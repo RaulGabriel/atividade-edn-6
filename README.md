@@ -47,7 +47,7 @@ Este projeto consome dados das seguintes APIs públicas:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/RaulGabriel/atividade-edn-6.git](https://github.com/RaulGabriel/atividade-edn-6.git)
+    git clone <url-repositorio>
     ```
 2.  **Navegue até a pasta do projeto:**
     ```bash
